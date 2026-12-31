@@ -98,4 +98,4 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Como foi para você
 
-A experiência foi interessante. Consegui verificar alguns conceitos, receber ajuda para solucionar um desafio e organizar meus estudos. O agente da DIO demonstrou como a IA pode ser uma grande aliada no aprendizado e no desenvolvimento profissional.
+A experiência foi interessante. Consegui compreender melhor alguns conceitos, receber ajuda para solucionar um desafio e organizar meus estudos. O agente da DIO demonstrou como a IA pode ser uma grande aliada no aprendizado e no desenvolvimento profissional.
